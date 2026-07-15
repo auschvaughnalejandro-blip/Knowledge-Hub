@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "purpose": "Layout patterns lifted from specific deck slides. Views compose these patterns; don't invent new ones."
+  },
+  "patterns": {
+    "darkHero": {
+      "from": "cover / Thank you slides",
+      "spec": "surface-dark background, oversized four-point-star watermark, centered display serif in white, cyan-300 or mist subtitle, logo top-right"
+    },
+    "slideHeader": {
+      "from": "'The Reality Today', 'Why Flare?' slides",
+      "spec": "h1 heading in ocean-600 heading font, immediately followed by short bold ink-900 kicker line"
+    },
+    "statRow": {
+      "from": "'Why this matters now' slide",
+      "spec": "row of display-serif numerals in ocean/navy with small ink-600 labels beneath, thin mist-200 hairline divider below, italic takeaway line under the row"
+    },
+    "navyBand": {
+      "from": "'Founders spend more time…' band",
+      "spec": "full-width navy-800 band, centered white serif line — used for the Google Maps quote and takeaways"
+    },
+    "pillCard": {
+      "from": "'Existing Landscape' org pills",
+      "spec": "white pill (radius pill), navy-700 bold label, card shadow, subtle hover lift"
+    },
+    "comparisonTable": {
+      "from": "'Why Flare? The Gap' slide",
+      "spec": "two-column table; left header mist-200 with navy text, right header navy-700 with white text; zebra rows white/mist-50; right column bold navy"
+    },
+    "chevronStepper": {
+      "from": "LaunchPath five-stage slide",
+      "spec": "navy chevron arrows with white serif stage names, each with its founder question beneath in ink-600: Validate/'Is my idea viable?', Plan/'What's my model?', Launch/'What do I need to register?', Operate/'How do I run day-to-day?', Grow/'How do I scale up?'"
+    },
+    "roadmapPanel": {
+      "from": "'Example User Journey' café roadmap card",
+      "spec": "white panel with float shadow; navy-700 header bar titled 'Your Startup Roadmap'; meta line (business, structure, est. time, est. cost); sky-400 uppercase eyebrows ('TODAY'S PRIORITY', 'THIS WEEK', 'RECOMMENDED OPPORTUNITIES') over navy content"
+    },
+    "featureCard": {
+      "from": "'Ask Flare AI' / 'Meet the Flare Team' cards",
+      "spec": "white card, navy-700 header bar with white title, list items with sky-400 dot bullets and bold navy text"
+    }
+  },
+  "views": {
+    "home":  ["darkHero", "slideHeader + statRow", "navyBand (Google Maps quote)", "three featureCards: Learn / Ask / Build", "pillCard ecosystem strip", "footer"],
+    "learn": ["slideHeader", "pathway grid of featureCards", "detail panel styled like roadmapPanel"],
+    "ask":   ["slideHeader", "chat inside a featureCard", "scripted-preview disclaimer"],
+    "build": ["slideHeader", "idea selector pillCards", "chevronStepper", "roadmapPanel"]
+  }
+}
